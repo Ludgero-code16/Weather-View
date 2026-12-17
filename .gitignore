@@ -1,0 +1,9 @@
+.vs/
+obj/
+bin/*
+!bin/data/
+*.user
+*.exe
+*.dll
+*.pdb
+.env
